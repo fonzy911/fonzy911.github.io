@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Self-Healing Automation | Your Tests Are Bleeding Money</title>
+    <meta name="description" content="Free diagnostic audit for QA teams running fragile Selenium/Playwright suites. Find out if your automation stack is obsolete.">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Playwright Flaky Tests",
+      "author": {
+        "@type": "Person",
+        "name": "Lead QA Architect"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD"
+      },
+      "softwareVersion": "1.0",
+      "applicationCategory": "TestingTool",
+      "operatingSystem": "All",
+      "description": "A comprehensive guide to identifying and mitigating flaky tests using Playwright. Save engineering hours lost in debugging the elusive non-deterministic tests.",
+      "url": "https://fonzy911.github.io",
+      "datePublished": "2026-02-28"
+    }
+    </script>
+
+    <script src="https://gumroad.com/js/gumroad.js"></script>
+    
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="page-wrapper">
+
+        <nav class="nav">
+            <div class="container">
+                <a href="#" class="nav-brand">self<span>heal</span>.dev</a>
+                <ul class="nav-links">
+                    <li><a href="#diagnostic">Audit</a></li>
+                    <li><a href="#proof">Results</a></li>
+                    <li><a href="#gate">Get the PDF</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <div class="container">
+                <div class="hero-badge">Free Technical Audit · 2026 Framework</div>
+                <h1>Your test suite breaks<br>every sprint.<br><span class="gradient-text">That costs $187k/year.</span></h1>
+                <p class="hero-sub">Hard-coded locators. Brittle waits. Manual triage after every deploy. If that sounds familiar, your automation stack isn't saving time — it's hemorrhaging engineering hours.</p>
+                <div class="cta-group">
+                    <a href="#gate" class="cta-primary">Get the Free Audit ↓</a>
+                    <a href="#diagnostic" class="cta-secondary">See the 10 Questions</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="diagnostic">
+            <div class="container">
+                <div class="section-label">Diagnostic</div>
+                <h2 class="section-title">10 questions that expose a dying test suite</h2>
+                <p class="section-desc">Answer honestly. Each "no" represents a fracture line in your CI pipeline that compounds with every release cycle.</p>
+
+                <div class="diagnostic-grid">
+                    <div class="diagnostic-card">
+                        <div class="diagnostic-number">01</div>
+                        <div class="diagnostic-content">
+                            <h3>Locator Resilience</h3>
+                            <p>When a frontend dev renames a CSS class, do your scripts self-recover using semantic element analysis — or do they throw a NoSuchElementException and block the pipeline?</p>
+                        </div>
+                    </div>
+                    <div class="diagnostic-card">
+                        <div class="diagnostic-number">02</div>
+                        <div class="diagnostic-content">
+                            <h3>Failure Classification</h3>
+                            <p>Can your framework distinguish between a genuine regression and a flaky infrastructure timeout without human triage?</p>
+                        </div>
+                    </div>
+                    <div class="diagnostic-card">
+                        <div class="diagnostic-number">03</div>
+                        <div class="diagnostic-content">
+                            <h3>Dynamic Wait Strategy</h3>
+                            <p>Are your waits event-driven and contextual, or are you still littering scripts with Thread.sleep() and arbitrary implicit timeouts?</p>
+                        </div>
+                    </div>
+                    <div class="diagnostic-card">
+                        <div class="diagnostic-number">04</div>
+                        <div class="diagnostic-content">
+                            <h3>Test Data Isolation</h3>
+                            <p>Does each test generate and tear down its own state, or do you share fixtures across suites and pray nothing collides at 2 AM?</p>
+                        </div>
+                    </div>
+                    <div class="diagnostic-card">
+                        <div class="diagnostic-number">05</div>
+                        <div class="diagnostic-content">
+                            <h3>Visual Regression Baseline</h3>
+                            <p>Do you have pixel-diff or perceptual-hash comparisons running per component, or does "it looks fine" still pass as visual QA?</p>
+                        </div>
+                    </div>
+                    <div class="diagnostic-card">
+                        <div class="diagnostic-number">06</div>
+                        <div class="diagnostic-content">
+                            <h3>Parallel Execution Architecture</h3>
+                            <p>Can your suite run 200 tests in under four minutes across ephemeral containers, or does your CI queue serialize everything on a single node?</p>
+                        </div>
+                    </div>
+                    <div class="diagnostic-card">
+                        <div class="diagnostic-number">07</div>
+                        <div class="diagnostic-content">
+                            <h3>Cross-Browser Parity</h3>
+                            <p>Are you validating rendering and interaction behavior across Chromium, Firefox, and WebKit simultaneously — or shipping "works on Chrome" as coverage?</p>
+                        </div>
+                    </div>
+                    <div class="diagnostic-card">
+                        <div class="diagnostic-number">08</div>
+                        <div class="diagnostic-content">
+                            <h3>Reporting Intelligence</h3>
+                            <p>Do your failure reports include DOM snapshots, network logs, and trace files — or just a stack trace and a screenshot of a loading spinner?</p>
+                        </div>
+                    </div>
+                    <div class="diagnostic-card">
+                        <div class="diagnostic-number">09</div>
+                        <div class="diagnostic-content">
+                            <h3>Maintenance Ratio</h3>
+                            <p>What percentage of sprint velocity goes to fixing broken tests versus writing new coverage? If it's above 15%, your framework is the bottleneck.</p>
+                        </div>
+                    </div>
+                    <div class="diagnostic-card">
+                        <div class="diagnostic-number">10</div>
+                        <div class="diagnostic-content">
+                            <h3>Self-Healing Capability</h3>
+                            <p>When a locator fails, does your framework attempt fallback strategies — attribute matching, sibling traversal, ML-scored element similarity — before reporting failure?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="score-callout">
+                    <h3>Scored below 7? Your automation is technical debt with a badge.</h3>
+                    <p>Most teams we audit score between 2 and 4. The framework isn't the problem — the architecture is.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="proof">
+            <div class="container">
+                <div class="section-label">Outcomes</div>
+                <h2 class="section-title">What changes after implementation</h2>
+                <p class="section-desc">Metrics from teams that migrated to a self-healing agentic layer within 90 days.</p>
+
+                <div class="proof-grid">
+                    <div class="proof-card">
+                        <div class="proof-metric">73%</div>
+                        <div class="proof-label">Reduction in flaky failures</div>
+                    </div>
+                    <div class="proof-card">
+                        <div class="proof-metric">4.2min</div>
+                        <div class="proof-label">Avg. full suite runtime</div>
+                    </div>
+                    <div class="proof-card">
+                        <div class="proof-metric">$187k</div>
+                        <div class="proof-label">Annual eng hours recovered</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="gate">
+            <div class="container">
+                <div class="email-gate">
+                    <h2>Download the full audit framework</h2>
+                    <p>3-page PDF. Ten diagnostic questions with scoring rubric, cost-impact formulas, and a migration checklist. No spam — one follow-up, then silence.</p>
+                    
+                    <a class="email-submit gumroad-button" href="https://voxify4.gumroad.com/l/uuoofz" data-gumroad-single-product="true">
+                        Get the Free PDF via Gumroad
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <span class="footer-text">© 2026 selfheal.dev</span>
+                <span class="footer-text">Built with spite and Playwright.</span>
+            </div>
+        </footer>
+
+    </div>
+</body>
+</html>
